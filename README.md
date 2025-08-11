@@ -34,8 +34,7 @@
 				"id": 1,
 				"name": "Alice",
 				"teacher_name": "aaa"
-			},
-			...
+			}
 		]
 		```
 
