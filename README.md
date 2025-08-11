@@ -1,4 +1,4 @@
-# Django 學生/老師 API 專案
+# Django API Practice
 
 本專案是一個使用 Django 5 + Django REST Framework (DRF) 建立的簡易 API，提供學生與老師的基本資料查詢。
 
